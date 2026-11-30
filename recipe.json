@@ -1,0 +1,130 @@
+{
+  "name": "fantastico",
+  "version": 6,
+  "interface": 1,
+  "build": "fantastico",
+  "sources": [
+    "src/synth.cpp",
+    "src/page.cpp",
+    "card.s"
+  ],
+  "card": {
+    "level": 10,
+    "frame": "pleat_frame",
+    "pick": null,
+    "input": "pleat_input",
+    "pictures": false,
+    "folders": [],
+    "asks": [
+      {
+        "kind": "engine",
+        "name": "fantastico",
+        "stereo": true,
+        "cycles": 32000,
+        "voice_bytes": 0,
+        "voice_align": 4,
+        "render": "fantastico_render",
+        "reset": null,
+        "shown": "pleat_shown",
+        "params": [
+          {
+            "name": "what",
+            "low": 0,
+            "high": 32767,
+            "start": 1964
+          },
+          {
+            "name": "attack",
+            "low": 0,
+            "high": 32767,
+            "start": 6553
+          },
+          {
+            "name": "release",
+            "low": 0,
+            "high": 32767,
+            "start": 12779
+          },
+          {
+            "name": "ensemble",
+            "low": 0,
+            "high": 32767,
+            "start": 17694
+          },
+          {
+            "name": "phaser rate",
+            "low": 0,
+            "high": 32767,
+            "start": 10485
+          },
+          {
+            "name": "phaser depth",
+            "low": 0,
+            "high": 32767,
+            "start": 19005
+          },
+          {
+            "name": "phaser feedback",
+            "low": 0,
+            "high": 32767,
+            "start": 8519
+          },
+          {
+            "name": "phaser mix",
+            "low": 0,
+            "high": 32767,
+            "start": 0
+          }
+        ],
+        "sounds": [
+          {
+            "name": "string duet",
+            "file": "string-duet.json"
+          },
+          {
+            "name": "brass telegram",
+            "file": "presets/brass-telegram.json"
+          },
+          {
+            "name": "amber room",
+            "file": "presets/amber-room.json"
+          },
+          {
+            "name": "gallery violins",
+            "file": "presets/gallery-violins.json"
+          },
+          {
+            "name": "breathing reeds",
+            "file": "presets/breathing-reeds.json"
+          },
+          {
+            "name": "vesper tide",
+            "file": "presets/vesper-tide.json"
+          }
+        ]
+      },
+      {
+        "kind": "stage",
+        "name": "ensemble",
+        "point": "instrument",
+        "cycles": 35000,
+        "listens": false,
+        "memory": null,
+        "process": "pleat_stage"
+      },
+      {
+        "kind": "keeps",
+        "name": "registration",
+        "changed": "pleat_changed",
+        "keys": [
+          {
+            "name": "pleat_map",
+            "files": [
+              "synth"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

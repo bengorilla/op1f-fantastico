@@ -1,0 +1,65 @@
+{
+  "recalled_eight_values": [
+    741,
+    88,
+    80,
+    71,
+    62,
+    54,
+    45,
+    37
+  ],
+  "dry_phrase_level_span_db": 0.23,
+  "harmonic_centroid_hz_on_C4": {
+    "Cello": 272,
+    "Viola": 659,
+    "Violin": 1416,
+    "Organ": 373,
+    "Brass": 479,
+    "Choir": 1060
+  },
+  "centre_and_halfblend_range_db": 2.32,
+  "chord_modes": {
+    "dry": {
+      "rms_db": -20.74,
+      "peak_db": -7.38,
+      "correlation": 1.0,
+      "mono_change_db": 0.0
+    },
+    "ensemble": {
+      "rms_db": -21.28,
+      "peak_db": -7.67,
+      "correlation": 0.875,
+      "mono_change_db": -0.28
+    },
+    "phaser": {
+      "rms_db": -23.59,
+      "peak_db": -10.05,
+      "correlation": 1.0,
+      "mono_change_db": 0.0
+    },
+    "both": {
+      "rms_db": -24.35,
+      "peak_db": -10.92,
+      "correlation": 0.88,
+      "mono_change_db": -0.27
+    },
+    "wobble": {
+      "rms_db": -23.39,
+      "peak_db": -8.76,
+      "correlation": 0.436,
+      "mono_change_db": -1.44
+    }
+  },
+  "peak_partial_motion_cents": {
+    "0": 0.0,
+    "54": 4.84,
+    "100": 44.18
+  },
+  "six_voice_mean_us_per_block": 3.599,
+  "six_voice_automated_mean_us_per_block": 3.8,
+  "stress_mix_or_output_clips": 0,
+  "stress_final_peak_pcm16": 0,
+  "peak_concurrent_voices": 6,
+  "device_cpu_headroom": null
+}

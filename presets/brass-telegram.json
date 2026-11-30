@@ -1,0 +1,51 @@
+{
+  "op1f_engine": "fantastico",
+  "adsr": [
+    64,
+    9600,
+    32767,
+    2048,
+    4000,
+    4800,
+    8192,
+    27000
+  ],
+  "fx_active": true,
+  "fx_params": [
+    6208,
+    9000,
+    8100,
+    6300,
+    0,
+    0,
+    0,
+    0
+  ],
+  "fx_type": "delay",
+  "knobs": [
+    21604,
+    983,
+    6226,
+    5570,
+    10485,
+    19005,
+    8519,
+    0
+  ],
+  "lfo_active": false,
+  "lfo_params": [
+    9280,
+    32606,
+    1296,
+    9200,
+    0,
+    0,
+    0,
+    0
+  ],
+  "lfo_type": "value",
+  "name": "brass telegram",
+  "octave": 0,
+  "synth_version": 3,
+  "type": "dsynth"
+}

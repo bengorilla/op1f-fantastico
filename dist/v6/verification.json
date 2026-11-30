@@ -1,0 +1,251 @@
+{
+  "audition_seconds": {
+    "Dm7, upward sweep": 0.0,
+    "Hold Choir": 4.637,
+    "Hold Organ": 7.742,
+    "Hold Cello + Organ + Choir + Brass": 13.983,
+    "Return to violin": 21.319,
+    "G7": 22.698,
+    "Cmaj7": 25.578
+  },
+  "layers": {
+    "family_order": [
+      "Cello",
+      "Viola",
+      "Violin",
+      "Organ",
+      "Brass",
+      "Choir"
+    ],
+    "named_gains": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.0,
+        0.61,
+        0.61,
+        0.0,
+        0.0,
+        -0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.61,
+        0.61,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.6099,
+        -0.0001,
+        0.0,
+        0.0001,
+        0.0002,
+        0.6099
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0001,
+        0.0,
+        0.0001,
+        0.6099,
+        0.0,
+        0.6099
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -0.0,
+        0.0,
+        0.61,
+        0.61,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.61,
+        -0.0,
+        -0.0,
+        -0.0,
+        0.61,
+        0.0
+      ],
+      [
+        0.46,
+        -0.0,
+        -0.0,
+        0.46,
+        0.46,
+        0.0
+      ],
+      [
+        0.61,
+        -0.0,
+        -0.0,
+        0.61,
+        -0.0,
+        0.0
+      ],
+      [
+        0.46,
+        0.0002,
+        -0.0,
+        0.4599,
+        -0.0,
+        0.4601
+      ],
+      [
+        0.3801,
+        0.0001,
+        -0.0001,
+        0.3798,
+        0.3799,
+        0.3802
+      ]
+    ],
+    "largest_abs_inactive_fit": 0.000656
+  },
+  "held_chord_levels": {
+    "interior_dips_db": [
+      0.108,
+      0.078,
+      0.005,
+      0.001,
+      0.429,
+      0.354,
+      0.0,
+      0.361,
+      0.316,
+      0.363,
+      0.32,
+      0.069,
+      0.0,
+      0.123,
+      0.041,
+      0.0
+    ],
+    "interior_bumps_db": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "largest_adjacent_step_db": 0.044,
+    "largest_interior_dip_db": 0.429,
+    "largest_interior_bump_db": 0.0
+  },
+  "stress": {
+    "low_dry": {
+      "output_dbfs": -0.6128,
+      "pre_knee_db": 0.6987,
+      "ensemble_in_db": 0.6987,
+      "ensemble_out_db": 0.6987,
+      "phaser_guard_hits": 0,
+      "hard_clips": 0
+    },
+    "low_both": {
+      "output_dbfs": -4.3411,
+      "pre_knee_db": -4.3411,
+      "ensemble_in_db": 0.6987,
+      "ensemble_out_db": -1.8228,
+      "phaser_guard_hits": 0,
+      "hard_clips": 0
+    },
+    "high_dry": {
+      "output_dbfs": -2.6309,
+      "pre_knee_db": -2.6309,
+      "ensemble_in_db": -2.6309,
+      "ensemble_out_db": -2.6309,
+      "phaser_guard_hits": 0,
+      "hard_clips": 0
+    },
+    "high_both": {
+      "output_dbfs": -2.604,
+      "pre_knee_db": -2.604,
+      "ensemble_in_db": -2.6309,
+      "ensemble_out_db": -2.0881,
+      "phaser_guard_hits": 0,
+      "hard_clips": 0
+    },
+    "aligned_dry": {
+      "output_dbfs": -0.1987,
+      "pre_knee_db": 2.9503,
+      "ensemble_in_db": 2.9503,
+      "ensemble_out_db": 2.9503,
+      "phaser_guard_hits": 0,
+      "hard_clips": 0
+    },
+    "aligned_both": {
+      "output_dbfs": -0.278,
+      "pre_knee_db": 2.282,
+      "ensemble_in_db": 2.9503,
+      "ensemble_out_db": 4.7329,
+      "phaser_guard_hits": 0,
+      "hard_clips": 0
+    }
+  }
+}
