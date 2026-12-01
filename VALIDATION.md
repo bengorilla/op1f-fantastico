@@ -1,4 +1,10 @@
-# Fantastico v6 validation
+# Fantastico validation
+
+## v7 compact pack
+
+Lossless faceplate and fader compression plus cropped dial masks reduce the pack to 331,312 bytes. SHA-256 is `de7d5c37aba2f943ae6a9349f8de9f55661138c283cac55235241cd39569afcf`. On the host, 2,020 rendered frames matched v6 pixel for pixel and the 30-second audition matched sample for sample. bengorilla checked the compact panel on an OP-1 Field. The release build differs from that hardware candidate only in the two version fields and the checksum. Both SDK loader-room checks passed.
+
+## v6 reference checks
 
 ## WHAT voice map
 

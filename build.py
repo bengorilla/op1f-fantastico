@@ -50,6 +50,6 @@ def build(sdk, out):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('--sdk', type=Path, default=SDK)
-    parser.add_argument('--out', type=Path, default=ROOT/'dist'/'v6')
+    parser.add_argument('--out', type=Path, default=ROOT/'dist'/'v7')
     args = parser.parse_args()
     build(args.sdk,args.out)

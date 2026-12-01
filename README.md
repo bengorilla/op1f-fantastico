@@ -20,7 +20,7 @@ Huge thanks to the Open Field community!
 
 *String Duet, the starting sound. Both screenshots on this page come from the plugin’s own display code rendered on the host at the Field’s native 480 × 224 resolution.*
 
-**[Get Fantastico v6](dist/v6/fantastico.pack)** · **[Hear the stereo audition](dist/v6/Fantastico%20WHAT.wav)**
+**[Get Fantastico v7](dist/v7/fantastico.pack)** · **[Hear the stereo audition](dist/v6/Fantastico%20WHAT.wav)**
 
 The 30-second stereo audition opens on a held D minor seventh as WHAT moves from violin through choir and organ to the full blend and back. Two chords on String Duet bring it home. The recording is at the instrument’s own level.
 
@@ -85,7 +85,7 @@ Use Python 3 and OpenField commit `73292b5335a29164a89e3222ab9acaeb2c3590fe`. Se
 
 ```sh
 export OPENFIELD_SDK="../open-field"
-python3 build.py --sdk "$OPENFIELD_SDK" --out dist/v6
+python3 build.py --sdk "$OPENFIELD_SDK" --out dist/v7
 python3 tools/verify_audio.py
 python3 tools/verify_revision.py
 ```
